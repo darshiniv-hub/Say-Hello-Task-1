@@ -4,7 +4,7 @@ A one-screen phone app with my photo, my name and a line about me, and a button 
 
 **Built for:** Workora App Development, Task 1 (Your First App Screen)
 
-**Screen recording:** PASTE YOUR GOOGLE DRIVE OR UNLISTED YOUTUBE LINK HERE
+**Screen recording:** https://drive.google.com/file/d/1YPbb3rzGCsZM_SunzP6sMp8ZE0TzqucC/view?usp=drivesdk
 
 ![Say Hello on a phone](screenshot.png)
 
@@ -27,8 +27,9 @@ You need Node.js 22.13 or newer on the computer, and the Expo Go app on an Andro
 ## How I checked it
 
 - `node check.mjs` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT YOU TRIED ON THE PHONE, AND ON WHICH PHONE OR PHONES.
+- Tested on my Android phone using Expo Go. The photo, name, and bio display clearly, and tapping the button cycles through all the greetings and updates the count.
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to set up a React Native project with Expo and use state to update text when a button is pressed. Fixing terminal errors and missing `node_modules` taught me how to troubleshoot setup issues. Next, I want to add more screens and custom styling.
+
